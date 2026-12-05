@@ -969,8 +969,18 @@ footer a{color:#ffb4a2;text-decoration:none;font-weight:600}
 <footer>
   <div class="wrap">
     <p class="fbrand">AutoGrow Media · a service of PinnaclePlus (Gadget Glitz Mobile Accessories), Jabalpur</p>
-    <p>31, Jai Laxmi Watch, Indra Market, Jabalpur, Madhya Pradesh 482001</p>
-    <p>Email: <a href="mailto:auto.grow.media077@gmail.com">auto.grow.media077@gmail.com</a> · Phone/WhatsApp: <a href="tel:+919926188799">+91 99261 88799</a></p>
+    <p>31, Indra Market, Jabalpur</p>
+    <p>Email: <a href="mailto:auto.grow.media077@gmail.com">auto.grow.media077@gmail.com</a> · Phone/WhatsApp: <a href="tel:+917771829773">+91 77718 29773</a></p>
+    <form id="contact-form" style="margin-top:18px;max-width:420px">
+      <p class="fbrand" style="margin-bottom:8px">Contact us</p>
+      <input name="cname" type="text" placeholder="Your name" required style="width:100%;padding:10px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;box-sizing:border-box">
+      <input name="cphone" type="tel" placeholder="Phone / WhatsApp number" required style="width:100%;padding:10px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;box-sizing:border-box">
+      <textarea name="cmessage" placeholder="Your message" rows="3" required style="width:100%;padding:10px 12px;margin-bottom:8px;border:1px solid var(--line);border-radius:10px;background:transparent;color:inherit;font:inherit;font-size:14px;box-sizing:border-box"></textarea>
+      <button type="submit" class="btn small">Send message</button>
+    </form>
+    <script>
+    document.getElementById('contact-form').addEventListener('submit',function(e){e.preventDefault();var f=e.target;var body='Name: '+f.cname.value+'\nPhone/WhatsApp: '+f.cphone.value+'\n\n'+f.cmessage.value;window.location.href='mailto:auto.grow.media077@gmail.com?subject='+encodeURIComponent('AutoGrow enquiry from '+f.cname.value)+'&body='+encodeURIComponent(body);});
+    </script>
     <p>Results vary. We do not guarantee followers, views, sales or income.</p>
     <p style="margin-top:10px;font-size:12px">Terms · Privacy · Refund — pages to be added by the owner.</p>
   </div>
