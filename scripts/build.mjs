@@ -109,6 +109,14 @@ fbq('init','3449297221944239');
 fbq('track','PageView');
 </script>
 ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x)}</script>`).join("\n")}
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-3MP8WB8S50"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-3MP8WB8S50');
+</script>
 </head>
 <body>
 <noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3449297221944239&ev=PageView&noscript=1" alt=""></noscript>
@@ -644,6 +652,9 @@ write(path.join(root, "404.html"), layout({
 write(path.join(root, "vercel.json"), JSON.stringify({
   version: 2,
   trailingSlash: true,
+  redirects: [
+    { source: "/(.*)", has: [{ type: "host", value: "www.autogrowmedia.in" }], destination: "https://autogrowmedia.in/$1", statusCode: 301 },
+  ],
   headers: [
     { source: "/(.*)", headers: [
       { key: "X-Content-Type-Options", value: "nosniff" },

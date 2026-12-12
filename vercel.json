@@ -1,6 +1,19 @@
 {
   "version": 2,
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.autogrowmedia.in"
+        }
+      ],
+      "destination": "https://autogrowmedia.in/$1",
+      "statusCode": 301
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
