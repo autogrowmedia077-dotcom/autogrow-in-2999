@@ -1,6 +1,7 @@
 ---
 title: How Local Customers Find Shops on Instagram in 2027: A 30-Day Daily Visibility Playbook
 description: How a silent Instagram page makes businesses miss walk-in customers, and what a simple 30-day daily visibility system should look like for local businesses in 2027.
+seoTitle: How local customers find shops on Instagram
 category: Local Marketing
 datePublished: 2026-12-06
 dateModified: 2026-12-06
