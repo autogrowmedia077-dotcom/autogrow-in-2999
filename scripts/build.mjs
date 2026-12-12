@@ -115,7 +115,7 @@ ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x)}</script
 <header class="nav"><div class="wrap nav-in">
 <a class="logo" href="/" aria-label="AutoGrow Media home"><span class="logo-mark"><i></i><i></i><i></i></span><span>AutoGrow <em>Media</em></span></a>
 <nav class="nav-links" aria-label="Primary">${navItems.map(([h, l, k]) => navLink(h, l, k, current)).join("")}</nav>
-<a class="btn" href="/pricing/">Start for Rs 2,999/month</a>
+<a class="btn" href="${PAY}" target="_blank" rel="noopener">Start for Rs 2,999/month</a>
 </div></header>
 <main><div class="wrap">${body}</div></main>
 <footer><div class="wrap">
@@ -132,7 +132,7 @@ ${ld.map((x) => `<script type="application/ld+json">${JSON.stringify(x)}</script
 `;
 }
 
-const ctaBlock = (heading) => `<aside class="cta"><h2>${heading}</h2><p>AutoGrow Media creates and posts 2 Instagram reels every day for your business: Rs 2,999 a month, 60 reels, no shooting or editing from your side.</p><p><a class="btn" href="${PAY}" target="_blank" rel="noopener">Start for Rs 2,999/month</a> <a class="btn btn-ghost" href="/pricing/">See what is included</a></p></aside>`;
+const ctaBlock = (heading, secondary = ["See what is included", "/pricing/"]) => `<aside class="cta"><h2>${heading}</h2><p>AutoGrow Media creates and posts 2 Instagram reels every day for your business: Rs 2,999 a month, 60 reels, no shooting or editing from your side.</p><p><a class="btn" href="${PAY}" target="_blank" rel="noopener">Start for Rs 2,999/month</a> <a class="btn btn-ghost" href="${secondary[1]}">${secondary[0]}</a></p></aside>`;
 
 // ---------- blog ----------
 function inlineMarkdown(text) {
@@ -351,7 +351,7 @@ pages["pricing"] = {
 <p>You pay one month at a time on a secure Cashfree payment page. There is no auto-renewal on a saved card and no lock-in: if you do not pay for the next month, the service stops at the end of the month you paid for.</p>
 <h2>Refund and cancellation</h2>
 <p>Refunds apply when the service was not delivered. Every request is investigated against our posting records for your account. Low views, fewer followers or fewer sales are not grounds for a refund, because we never promise them. The full terms are on the <a href="/refund/">refund and cancellation page</a>.</p>
-${ctaBlock("Start for Rs 2,999 this month")}
+${ctaBlock("Start for Rs 2,999 this month", ["Read the refund terms", "/refund/"])}
 ${faqHtml([
   ["Is there a cheaper or bigger plan?", "No. There is one plan: Rs 2,999 a month for one business, up to 60 reels."],
   ["Do I have to pay again after a month?", "Only if you want to continue. Each payment covers one month. We do not auto-charge a saved card."],
