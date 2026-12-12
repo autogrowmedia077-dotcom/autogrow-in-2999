@@ -8,8 +8,6 @@ const publisher = {
   name: "AutoGrow Media",
   legalName: "PinnaclePlus (Gadget Glitz Mobile Accessories)",
   email: "auto.grow.media077@gmail.com",
-  phoneDisplay: "+91 77718 29773",
-  phoneHref: "+917771829773",
   address: "31, Indra Market, Jabalpur, Madhya Pradesh 482001",
   street: "31, Indra Market",
   city: "Jabalpur",
@@ -32,7 +30,6 @@ const organizationLd = {
   legalName: publisher.legalName,
   url: `${siteUrl}/`,
   email: publisher.email,
-  telephone: publisher.phoneHref,
   address: { "@type": "PostalAddress", streetAddress: publisher.street, addressLocality: publisher.city, addressRegion: publisher.region, postalCode: publisher.postal, addressCountry: "IN" },
   description: "AutoGrow Media creates and posts 2 Instagram reels every day for local businesses in India.",
 };
@@ -129,7 +126,7 @@ gtag('config', 'G-3MP8WB8S50');
 <footer><div class="wrap">
 <p class="fbrand">AutoGrow Media · a service of ${publisher.legalName}, Jabalpur</p>
 <p>${publisher.address}</p>
-<p>Email: <a href="mailto:${publisher.email}">${publisher.email}</a> · Phone/WhatsApp: <a href="tel:${publisher.phoneHref}">${publisher.phoneDisplay}</a></p>
+<p><a href="/contact/">Contact us</a></p>
 <p>Results vary. We do not guarantee followers, views, sales or income.</p>
 <nav class="footer-links" aria-label="Footer">${footerLinks.map(([h, l]) => `<a href="${h}">${l}</a>`).join("")}</nav>
 </div></footer>
@@ -442,13 +439,13 @@ pages["locations/jabalpur"] = {
 <li>Gyms, clinics and local service businesses</li>
 </ul>
 <h2>Working with us locally</h2>
-<p>Because we are in the same city, you can meet us at the Indra Market office by appointment, or we can do the whole thing on WhatsApp. Either way, the work is the same: your details and photos go into onboarding, your Instagram is connected through a secure step, and the reels start the next day.</p>
+<p>Because we are in the same city, you can meet us at the Indra Market office by appointment, or we can work remotely. Either way, the work is the same: your details and photos go into onboarding, your Instagram is connected through a secure step, and the reels start the next day.</p>
 <p>Hindi, English or a mix: you choose, and most Jabalpur businesses choose Hindi with some English words, because that is how their customers talk.</p>
 <h2>What it costs</h2>
 <p>Rs 2,999 per month for one business, up to 60 reels, posted at 12 PM and 7 PM. There is no separate local rate and no joining fee.</p>
 ${ctaBlock("Start with your own city's customers")}
 ${faqHtml([
-  ["Can we meet in person?", "Yes, by appointment, at 31 Indra Market, Jabalpur. Email auto.grow.media077@gmail.com or call +91 77718 29773 to fix a time."],
+  ["Can we meet in person?", "Yes, by appointment, at 31 Indra Market, Jabalpur. Use our contact form to request an appointment."],
   ["Do you only work with Jabalpur businesses?", "No, but Jabalpur is where we are based, and most of our earliest customers are local businesses here and in nearby cities."],
   ["Do you need photos of my shop?", "They help, and we will ask for a few during onboarding. If you have none, we build the reels from our own visuals in your colours."],
 ])}`,
@@ -548,13 +545,25 @@ pages["about"] = {
 <h2>Publisher information</h2>
 <p>AutoGrow Media is a service of ${publisher.legalName}, Jabalpur.</p>
 <p><strong>Address:</strong> ${publisher.address}<br>
-<strong>Email:</strong> <a href="mailto:${publisher.email}">${publisher.email}</a><br>
-<strong>Phone/WhatsApp:</strong> <a href="tel:${publisher.phoneHref}">${publisher.phoneDisplay}</a></p>
+<strong>Enquiries:</strong> <a href="/contact/">Use our contact form</a></p>
 <h2>Our approach to results</h2>
 <p>We focus on consistency and honest expectations. Daily posting gives a business more chances to be discovered, but results vary and we do not guarantee followers, views, sales or income. Anyone who does is guessing.</p>
 <p>Read <a href="/case-studies/">what we have delivered</a> or the <a href="/blog/">AutoGrow Media blog</a> for practical Instagram guidance for local businesses.</p>
 </article>`,
   jsonLd: [organizationLd, breadcrumbLd([["Home", "/"], ["About", "/about/"]])],
+};
+
+pages["contact"] = {
+  title: "Contact AutoGrow Media",
+  description: "Send AutoGrow Media a question about Instagram Autopilot, setup, or support.",
+  priority: "0.4",
+  body: `<section class="page" aria-labelledby="contact-heading"><span class="eyebrow">Contact</span>
+<h1 id="contact-heading">Contact AutoGrow Media</h1>
+<p class="lead">Have a question about the plan, setup, or your existing service? Send us a message.</p>
+<div class="note-box"><p>Use your name and a reply email address so we can get back to you. Please do not include passwords or payment details.</p></div>
+<p><a class="btn" style="color:#fff" href="https://docs.google.com/forms/d/e/1FAIpQLSew5XXSKa6iRnOz9CNPbItINbSfRbctCEsksFqSD00xFDw91w/viewform">Open enquiry form</a></p>
+<p><a href="/privacy/">Privacy policy</a></p></section>`,
+  jsonLd: [organizationLd, breadcrumbLd([["Home", "/"], ["Contact", "/contact/"]])],
 };
 
 const legal = {
@@ -588,7 +597,7 @@ const legal = {
 <h2>How we use information</h2>
 <p>We use information to respond to enquiries, verify payments, set up and deliver the service, create and schedule reels, provide support, prevent misuse, and understand whether our website and advertising are working.</p>
 <h2>Contact form</h2>
-<p>The website contact form opens your email app with the message prepared. The website itself does not store that form submission; the information reaches us only if you send the email.</p>
+<p>If you send us an enquiry through our contact form, we collect your name, reply email address and message. Your response is stored privately in AutoGrow Media’s business Google account and used to respond to your enquiry. Please do not include passwords or payment details.</p>
 <h2>Service providers</h2>
 <p>We may use payment, hosting, email, analytics, advertising and social-media providers to operate the service. They process information only as needed for their role and under their own terms and privacy policies.</p>
 <h2>Retention and security</h2>
