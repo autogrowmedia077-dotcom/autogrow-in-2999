@@ -195,7 +195,7 @@ for (const post of posts) {
 ${blocks.join("\n")}
 ${post.cta === "false" ? "" : ctaBlock("Keep your Instagram active every day")}
 </article>`;
-  write(path.join(root, "blog", post.slug, "index.html"), layout({ title: `${post.title} | AutoGrow Media Blog`, description: post.description, canonicalPath, image: post.image, type: "article", article: post, jsonLd, current: "blog", body }));
+  write(path.join(root, "blog", post.slug, "index.html"), layout({ title: `${post.seoTitle || post.title} | AutoGrow Media`, description: post.description, canonicalPath, image: post.image, type: "article", article: post, jsonLd, current: "blog", body }));
 }
 
 const blogCards = posts.map((post) => `<article class="card">
@@ -554,8 +554,8 @@ pages["about"] = {
 };
 
 pages["contact"] = {
-  title: "Contact AutoGrow Media",
-  description: "Send AutoGrow Media a question about Instagram Autopilot, setup, or support.",
+  title: "Contact AutoGrow Media | Instagram Autopilot",
+  description: "Questions about the Rs 2,999 Instagram Autopilot plan, setup or your existing service? Send us a message through our enquiry form.",
   priority: "0.4",
   body: `<section class="page" aria-labelledby="contact-heading"><span class="eyebrow">Contact</span>
 <h1 id="contact-heading">Contact AutoGrow Media</h1>
