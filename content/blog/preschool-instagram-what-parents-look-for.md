@@ -1,6 +1,6 @@
 ---
-title: "What to put on a preschool's Instagram so parents can decide"
-description: "Parents choosing a preschool are looking for the day, the people and the room, not slogans. What to post, what to avoid, and how to handle consent."
+title: What to put on a preschool's Instagram so parents can decide
+description: Parents choosing a preschool are looking for the day, the people and the room, not slogans. What to post, what to avoid, and how to handle consent.
 seoTitle: Preschool Instagram: what parents look for
 category: Local Marketing
 datePublished: 2026-12-13

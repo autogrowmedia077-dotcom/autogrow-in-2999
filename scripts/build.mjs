@@ -168,7 +168,7 @@ function parsePost(file) {
   const match = raw.match(/^---\n([\s\S]*?)\n---\n([\s\S]*)$/);
   if (!match) throw new Error(`Missing front matter in ${file}`);
   const data = {};
-  for (const line of match[1].split("\n")) { const i = line.indexOf(":"); if (i > -1) data[line.slice(0, i).trim()] = line.slice(i + 1).trim(); }
+  for (const line of match[1].split("\n")) { const i = line.indexOf(":"); if (i > -1) { const raw = line.slice(i + 1).trim(); data[line.slice(0, i).trim()] = /^"[\s\S]*"$/.test(raw) || /^'[\s\S]*'$/.test(raw) ? raw.slice(1, -1) : raw; } }
   const slug = path.basename(file, ".md");
   const words = match[2].trim().split(/\s+/).length;
   return { ...data, slug, body: match[2], readingTime: Math.max(1, Math.ceil(words / 200)) };
@@ -698,7 +698,7 @@ ${faqHtml([
 };
 
 pages["industries/construction-and-interiors"] = {
-  title: "Instagram Automation for Construction & Interiors | AutoGrow",
+  title: "Construction & Interiors Instagram Automation | AutoGrow",
   description: "Two Instagram reels a day for your construction or interior business, made from your own site clips and photos. Rs 2,999 a month, up to 60 reels.",
   ...industryPage("construction and interior businesses", "/industries/construction-and-interiors/", `<span class="eyebrow">Construction and interiors</span>
 <h1>Instagram automation for construction and interior businesses</h1>

@@ -1,6 +1,6 @@
 ---
-title: "Instagram for coaching institutes: what to post in and out of admission season"
-description: "What a parent checks on a coaching institute's Instagram in 30 seconds, the posts that keep working all year, and the claims to leave out."
+title: Instagram for coaching institutes: what to post in and out of admission season
+description: What a parent checks on a coaching institute's Instagram in 30 seconds, the posts that keep working all year, and the claims to leave out.
 seoTitle: Instagram for coaching institutes
 category: Local Marketing
 datePublished: 2026-12-13
