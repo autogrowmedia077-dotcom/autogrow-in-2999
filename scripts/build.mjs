@@ -224,8 +224,8 @@ const faqHtml = (items) => `<section><h2>Questions</h2><div class="faq-list">${i
 const pages = {};
 
 pages["instagram-automation"] = {
-  title: "Instagram Automation for Local Businesses — 2 Reels a Day | AutoGrow Media",
-  description: "We plan, make and post 2 Instagram reels every day for your business. Rs 2,999 a month, up to 60 reels, setup in 24 to 48 hours. No shooting, editing or uploading for you.",
+  title: "Instagram Automation: 2 Reels a Day | AutoGrow Media",
+  description: "We plan, make and post 2 Instagram reels every day for your business. Rs 2,999 a month, up to 60 reels, setup in 24 to 48 hours. No shooting or editing.",
   current: "automation",
   priority: "0.9",
   body: `<span class="eyebrow">Instagram automation</span>
@@ -281,7 +281,7 @@ ${faqHtml([
 };
 
 pages["reels-for-local-businesses"] = {
-  title: "Instagram Reels for Local Businesses — Made and Posted Daily | AutoGrow Media",
+  title: "Daily Instagram Reels for Local Businesses | AutoGrow Media",
   description: "Daily Instagram reels for local businesses: 2 reels a day, made from your own photos and clips or our visuals, posted for you. Rs 2,999 a month.",
   current: "reels",
   priority: "0.9",
@@ -322,7 +322,7 @@ ${faqHtml([
 };
 
 pages["pricing"] = {
-  title: "Pricing — Rs 2,999 a Month for Daily Instagram Reels | AutoGrow Media",
+  title: "Pricing: Rs 2,999 for Daily Instagram Reels | AutoGrow Media",
   description: "One plan: Rs 2,999 per month for 2 Instagram reels a day, up to 60 reels, made and posted for your business. No joining fee, no contract, no auto-charge.",
   current: "pricing",
   priority: "0.9",
@@ -374,7 +374,7 @@ ${faqHtml([
 };
 
 pages["case-studies"] = {
-  title: "Case Studies — What AutoGrow Media Actually Delivers | Instagram Reels",
+  title: "Case Studies: Instagram Reels We Delivered | AutoGrow Media",
   description: "Real AutoGrow Media customer cycles: business type, city, how many reels were made and posted, and the posting schedule. Delivery facts only, no invented numbers.",
   current: "cases",
   priority: "0.7",
@@ -425,7 +425,7 @@ ${ctaBlock("Run your own 60-reel cycle")}`,
 const cityPage = (city, current, body, extraLd) => ({ current: "cases", priority: "0.6", body, jsonLd: [organizationLd, serviceLd(`Instagram automation and reels service for businesses in ${city}`, `AutoGrow Media makes and posts 2 Instagram reels a day for businesses in ${city}, up to 60 reels a month.`, current), ...extraLd] });
 
 pages["locations/jabalpur"] = {
-  title: "Instagram Automation and Reels Service in Jabalpur | AutoGrow Media",
+  title: "Instagram Automation in Jabalpur | AutoGrow Media",
   description: "Daily Instagram reels for Jabalpur businesses. We are based at Indra Market, Jabalpur: 2 reels a day, up to 60 a month, posted for you. Rs 2,999 a month.",
   priority: "0.7",
   body: `<span class="eyebrow">Jabalpur</span>
@@ -460,7 +460,7 @@ ${faqHtml([
 };
 
 pages["locations/indore"] = {
-  title: "Instagram Reels Service for Businesses in Indore | AutoGrow Media",
+  title: "Instagram Reels for Indore Businesses | AutoGrow Media",
   description: "Daily Instagram reels for Indore businesses, delivered remotely: 2 reels a day, up to 60 a month, made and posted for you. Rs 2,999 a month.",
   priority: "0.6",
   body: `<span class="eyebrow">Indore</span>
@@ -498,7 +498,7 @@ ${faqHtml([
 };
 
 pages["locations/bhopal"] = {
-  title: "Instagram Automation for Businesses in Bhopal | AutoGrow Media",
+  title: "Instagram Automation in Bhopal | AutoGrow Media",
   description: "Instagram automation for Bhopal businesses: 2 reels a day made and posted for you, up to 60 reels a month, Rs 2,999. Run remotely from our Jabalpur office.",
   priority: "0.6",
   body: `<span class="eyebrow">Bhopal</span>
@@ -531,7 +531,7 @@ ${faqHtml([
 };
 
 pages["about"] = {
-  title: "About AutoGrow Media — Instagram Autopilot for Local Businesses",
+  title: "About AutoGrow Media | Instagram Autopilot",
   description: "AutoGrow Media is a Jabalpur-based service that creates and posts daily Instagram reels for local businesses across India.",
   current: "about",
   priority: "0.6",
