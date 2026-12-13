@@ -195,7 +195,7 @@ for (const post of posts) {
 ${blocks.join("\n")}
 ${post.cta === "false" ? "" : ctaBlock("Keep your Instagram active every day")}
 </article>`;
-  write(path.join(root, "blog", post.slug, "index.html"), layout({ title: `${post.title} | AutoGrow Media Blog`, description: post.description, canonicalPath, image: post.image, type: "article", article: post, jsonLd, current: "blog", body }));
+  write(path.join(root, "blog", post.slug, "index.html"), layout({ title: `${post.seoTitle || post.title} | AutoGrow Media`, description: post.description, canonicalPath, image: post.image, type: "article", article: post, jsonLd, current: "blog", body }));
 }
 
 const blogCards = posts.map((post) => `<article class="card">
@@ -217,7 +217,7 @@ write(path.join(root, "blog", "index.html"), layout({
 
 // ---------- content pages ----------
 const faqLd = (items) => ({ "@context": "https://schema.org", "@type": "FAQPage", mainEntity: items.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
-const serviceLd = (name, description, path) => ({ "@context": "https://schema.org", "@type": "Service", name, serviceType: "Instagram content creation and daily posting", description, provider: { "@id": `${siteUrl}/#organization` }, areaServed: { "@type": "Country", name: "India" }, url: absolute(path), offers: { "@type": "Offer", price: "2999", priceCurrency: "INR", availability: "https://schema.org/InStock", url: `${siteUrl}/pricing/`, description: "Rs 2,999 per month for one business: 2 reels a day, up to 60 reels a month, made and posted for you." } });
+const serviceLd = (name, description, path, areaServed = { "@type": "Country", name: "India" }) => ({ "@context": "https://schema.org", "@type": "Service", name, serviceType: "Instagram content creation and daily posting", description, provider: { "@id": `${siteUrl}/#organization` }, areaServed, url: absolute(path), offers: { "@type": "Offer", price: "2999", priceCurrency: "INR", availability: "https://schema.org/InStock", url: `${siteUrl}/pricing/`, description: "Rs 2,999 per month for one business: 2 reels a day, up to 60 reels a month, made and posted for you." } });
 const breadcrumbLd = (items) => ({ "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: items.map(([name, path], i) => ({ "@type": "ListItem", position: i + 1, name, item: absolute(path) })) });
 const faqHtml = (items) => `<section><h2>Questions</h2><div class="faq-list">${items.map(([q, a]) => `<details><summary>${q}</summary><p>${a}</p></details>`).join("")}</div></section>`;
 
@@ -363,8 +363,13 @@ ${faqHtml([
   ["What if I want more than 2 reels a day?", "Tell us. A second business or a higher volume is a separate arrangement, quoted separately."],
   ["Do you charge for setup?", "No. Setup is included and usually done within 24 to 48 hours of your onboarding form."],
 ])}`,
-  jsonLd: [organizationLd, { "@context": "https://schema.org", "@type": "Product", name: "AutoGrow Instagram Autopilot", description: "2 Instagram reels every day, up to 60 a month, made and posted for one business.", brand: { "@id": `${siteUrl}/#organization` }, offers: { "@type": "Offer", price: "2999", priceCurrency: "INR", availability: "https://schema.org/InStock", url: `${siteUrl}/pricing/` } },
-    faqLd([["Is there a cheaper or bigger plan?", "No. There is one plan: Rs 2,999 a month for one business, up to 60 reels."], ["Do you charge for setup?", "No. Setup is included and usually done within 24 to 48 hours of your onboarding form."]]),
+  jsonLd: [organizationLd, serviceLd("AutoGrow Instagram Autopilot", "2 Instagram reels every day, up to 60 a month, made and posted for one business.", "/pricing/"),
+    faqLd([
+      ["Is there a cheaper or bigger plan?", "No. There is one plan: Rs 2,999 a month for one business, up to 60 reels."],
+      ["Do I have to pay again after a month?", "Only if you want to continue. Each payment covers one month. We do not auto-charge a saved card."],
+      ["What if I want more than 2 reels a day?", "Tell us. A second business or a higher volume is a separate arrangement, quoted separately."],
+      ["Do you charge for setup?", "No. Setup is included and usually done within 24 to 48 hours of your onboarding form."],
+    ]),
     breadcrumbLd([["Home", "/"], ["Pricing", "/pricing/"]])],
 };
 
@@ -449,8 +454,8 @@ ${faqHtml([
   ["Do you only work with Jabalpur businesses?", "No, but Jabalpur is where we are based, and most of our earliest customers are local businesses here and in nearby cities."],
   ["Do you need photos of my shop?", "They help, and we will ask for a few during onboarding. If you have none, we build the reels from our own visuals in your colours."],
 ])}`,
-  jsonLd: [organizationLd, serviceLd("Instagram automation for Jabalpur businesses", "AutoGrow Media makes and posts 2 Instagram reels a day for businesses in Jabalpur, up to 60 reels a month.", "/locations/jabalpur/"),
-    faqLd([["Can we meet in person?", "Yes, by appointment, at 31 Indra Market, Jabalpur."], ["Do you need photos of my shop?", "They help, and we will ask for a few during onboarding."]]),
+  jsonLd: [organizationLd, serviceLd("Instagram automation for Jabalpur businesses", "AutoGrow Media makes and posts 2 Instagram reels a day for businesses in Jabalpur, up to 60 reels a month.", "/locations/jabalpur/", [{ "@type": "City", name: "Jabalpur" }, { "@type": "Country", name: "India" }]),
+    faqLd([["Can we meet in person?", "Yes, by appointment, at 31 Indra Market, Jabalpur. Use our contact form to request an appointment."], ["Do you only work with Jabalpur businesses?", "No, but Jabalpur is where we are based, and most of our earliest customers are local businesses here and in nearby cities."], ["Do you need photos of my shop?", "They help, and we will ask for a few during onboarding. If you have none, we build the reels from our own visuals in your colours."]]),
     breadcrumbLd([["Home", "/"], ["Jabalpur", "/locations/jabalpur/"]])],
 };
 
@@ -487,8 +492,8 @@ ${faqHtml([
   ["Is the price different for Indore?", "No. One plan, Rs 2,999 a month, wherever you are in India."],
   ["How do you know my customers' language?", "You tell us during onboarding. Most Indore businesses pick Hindi with English words, or English for a premium audience."],
 ])}`,
-  jsonLd: [organizationLd, serviceLd("Instagram reels service for Indore businesses", "AutoGrow Media makes and posts 2 Instagram reels a day for businesses in Indore, delivered remotely, up to 60 reels a month.", "/locations/indore/"),
-    faqLd([["Do you need to visit my shop?", "No. Everything is done remotely."], ["Is the price different for Indore?", "No. One plan, Rs 2,999 a month, wherever you are in India."]]),
+  jsonLd: [organizationLd, serviceLd("Instagram reels service for Indore businesses", "AutoGrow Media makes and posts 2 Instagram reels a day for businesses in Indore, delivered remotely, up to 60 reels a month.", "/locations/indore/", [{ "@type": "City", name: "Indore" }, { "@type": "Country", name: "India" }]),
+    faqLd([["Do you need to visit my shop?", "No. Everything is done remotely. Photos and short clips from your phone are enough, and we can work from your existing Instagram content."], ["Is the price different for Indore?", "No. One plan, Rs 2,999 a month, wherever you are in India."], ["How do you know my customers' language?", "You tell us during onboarding. Most Indore businesses pick Hindi with English words, or English for a premium audience."]]),
     breadcrumbLd([["Home", "/"], ["Indore", "/locations/indore/"]])],
 };
 
@@ -520,8 +525,8 @@ ${faqHtml([
   ["Can the reels be in Hindi?", "Yes. Hindi-first is the default for most Bhopal businesses, with English words where they help."],
   ["What do you need from me to start?", "Payment for the month, one onboarding form with your business details and photos, and a few minutes to connect your Instagram through the secure step."],
 ])}`,
-  jsonLd: [organizationLd, serviceLd("Instagram automation for Bhopal businesses", "AutoGrow Media makes and posts 2 Instagram reels a day for businesses in Bhopal, delivered remotely from Jabalpur.", "/locations/bhopal/"),
-    faqLd([["Do you have an office in Bhopal?", "No. We are based in Jabalpur and deliver everything remotely over WhatsApp."], ["Can the reels be in Hindi?", "Yes. Hindi-first is the default for most Bhopal businesses."]]),
+  jsonLd: [organizationLd, serviceLd("Instagram automation for Bhopal businesses", "AutoGrow Media makes and posts 2 Instagram reels a day for businesses in Bhopal, delivered remotely from Jabalpur.", "/locations/bhopal/", [{ "@type": "City", name: "Bhopal" }, { "@type": "Country", name: "India" }]),
+    faqLd([["Do you have an office in Bhopal?", "No. We are based in Jabalpur and deliver everything remotely over WhatsApp. There is no local visit and no extra charge for it."], ["Can the reels be in Hindi?", "Yes. Hindi-first is the default for most Bhopal businesses, with English words where they help."], ["What do you need from me to start?", "Payment for the month, one onboarding form with your business details and photos, and a few minutes to connect your Instagram through the secure step."]]),
     breadcrumbLd([["Home", "/"], ["Bhopal", "/locations/bhopal/"]])],
 };
 
@@ -554,8 +559,8 @@ pages["about"] = {
 };
 
 pages["contact"] = {
-  title: "Contact AutoGrow Media",
-  description: "Send AutoGrow Media a question about Instagram Autopilot, setup, or support.",
+  title: "Contact AutoGrow Media | Instagram Autopilot",
+  description: "Questions about the Rs 2,999 Instagram Autopilot plan, setup or your existing service? Send us a message through our enquiry form.",
   priority: "0.4",
   body: `<section class="page" aria-labelledby="contact-heading"><span class="eyebrow">Contact</span>
 <h1 id="contact-heading">Contact AutoGrow Media</h1>

@@ -1,6 +1,7 @@
 ---
 title: Freelance Editor, Agency or Daily Reels Automation? The Real Cost and Benefit for Local Businesses
 description: An honest cost and time comparison of DIY reels, freelance editors, social media agencies and daily Reels automation for Indian local businesses.
+seoTitle: Reels automation vs agency: the real cost
 category: Instagram Strategy
 datePublished: 2026-12-06
 dateModified: 2026-12-06
