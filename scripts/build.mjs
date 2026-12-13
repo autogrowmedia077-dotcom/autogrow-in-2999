@@ -4,6 +4,7 @@ import path from "node:path";
 const root = process.cwd();
 const siteUrl = "https://autogrowmedia.in";
 const today = "2026-12-12";
+const updatedToday = "2026-12-13";
 const publisher = {
   name: "AutoGrow Media",
   legalName: "PinnaclePlus (Gadget Glitz Mobile Accessories)",
@@ -52,6 +53,9 @@ const footerLinks = [
   ["/locations/jabalpur/", "Jabalpur"],
   ["/locations/indore/", "Indore"],
   ["/locations/bhopal/", "Bhopal"],
+  ["/industries/coaching-institutes/", "Coaching institutes"],
+  ["/industries/preschools/", "Preschools"],
+  ["/industries/construction-and-interiors/", "Construction & interiors"],
   ["/blog/", "Blog"],
   ["/about/", "About"],
   ["/terms/", "Terms"],
@@ -225,6 +229,7 @@ const pages = {};
 
 pages["instagram-automation"] = {
   title: "Instagram Automation: 2 Reels a Day | AutoGrow Media",
+  updated: updatedToday,
   description: "We plan, make and post 2 Instagram reels every day for your business. Rs 2,999 a month, up to 60 reels, setup in 24 to 48 hours. No shooting or editing.",
   current: "automation",
   priority: "0.9",
@@ -267,6 +272,13 @@ pages["instagram-automation"] = {
 ${ctaBlock("Two reels a day, starting this week")}
 <h2>What we do not promise</h2>
 <p>We do not guarantee followers, views, enquiries or sales, and nobody honestly can. What we do promise is delivery: two reels a day, made for your business, posted on schedule. More consistent posting gives your account more chances to be found. What happens after that depends on your business, your market and your audience.</p>
+<h2>Who we do this for</h2>
+<p>Most of our work is with businesses that sell to people nearby. The reels change with the trade: what a coaching institute has to show a parent is not what a construction firm has to show a customer. We have written up what each one needs, with the delivery we have actually done for that trade:</p>
+<ul>
+<li><a href="/industries/coaching-institutes/">Instagram automation for coaching institutes</a></li>
+<li><a href="/industries/preschools/">Instagram automation for preschools</a></li>
+<li><a href="/industries/construction-and-interiors/">Instagram automation for construction and interior businesses</a></li>
+</ul>
 ${faqHtml([
   ["Do I have to shoot or edit anything?", "No. We make the reels. If you want your own photos, clips or logo used, you can share them during onboarding."],
   ["Will you post without asking me first?", "Yes. Reels go out on the schedule set during onboarding. You can ask for a change of topic or style at any time, and you can see everything on your own profile."],
@@ -282,6 +294,7 @@ ${faqHtml([
 
 pages["reels-for-local-businesses"] = {
   title: "Daily Instagram Reels for Local Businesses | AutoGrow Media",
+  updated: updatedToday,
   description: "Daily Instagram reels for local businesses: 2 reels a day, made from your own photos and clips or our visuals, posted for you. Rs 2,999 a month.",
   current: "reels",
   priority: "0.9",
@@ -323,6 +336,7 @@ ${faqHtml([
 
 pages["pricing"] = {
   title: "Pricing: Rs 2,999 for Daily Instagram Reels | AutoGrow Media",
+  updated: updatedToday,
   description: "One plan: Rs 2,999 per month for 2 Instagram reels a day, up to 60 reels, made and posted for your business. No joining fee, no contract, no auto-charge.",
   current: "pricing",
   priority: "0.9",
@@ -375,6 +389,7 @@ ${faqHtml([
 
 pages["case-studies"] = {
   title: "Case Studies: Instagram Reels We Delivered | AutoGrow Media",
+  updated: updatedToday,
   description: "Real AutoGrow Media customer cycles: business type, city, how many reels were made and posted, and the posting schedule. Delivery facts only, no invented numbers.",
   current: "cases",
   priority: "0.7",
@@ -426,6 +441,7 @@ const cityPage = (city, current, body, extraLd) => ({ current: "cases", priority
 
 pages["locations/jabalpur"] = {
   title: "Instagram Automation in Jabalpur | AutoGrow Media",
+  updated: updatedToday,
   description: "Daily Instagram reels for Jabalpur businesses. We are based at Indra Market, Jabalpur: 2 reels a day, up to 60 a month, posted for you. Rs 2,999 a month.",
   priority: "0.7",
   body: `<span class="eyebrow">Jabalpur</span>
@@ -461,6 +477,7 @@ ${faqHtml([
 
 pages["locations/indore"] = {
   title: "Instagram Reels for Indore Businesses | AutoGrow Media",
+  updated: updatedToday,
   description: "Daily Instagram reels for Indore businesses, delivered remotely: 2 reels a day, up to 60 a month, made and posted for you. Rs 2,999 a month.",
   priority: "0.6",
   body: `<span class="eyebrow">Indore</span>
@@ -499,6 +516,7 @@ ${faqHtml([
 
 pages["locations/bhopal"] = {
   title: "Instagram Automation in Bhopal | AutoGrow Media",
+  updated: updatedToday,
   description: "Instagram automation for Bhopal businesses: 2 reels a day made and posted for you, up to 60 reels a month, Rs 2,999. Run remotely from our Jabalpur office.",
   priority: "0.6",
   body: `<span class="eyebrow">Bhopal</span>
@@ -532,6 +550,7 @@ ${faqHtml([
 
 pages["about"] = {
   title: "About AutoGrow Media | Instagram Autopilot",
+  updated: updatedToday,
   description: "AutoGrow Media is a Jabalpur-based service that creates and posts daily Instagram reels for local businesses across India.",
   current: "about",
   priority: "0.6",
@@ -560,6 +579,7 @@ pages["about"] = {
 
 pages["contact"] = {
   title: "Contact AutoGrow Media | Instagram Autopilot",
+  updated: updatedToday,
   description: "Questions about the Rs 2,999 Instagram Autopilot plan, setup or your existing service? Send us a message through our enquiry form.",
   priority: "0.4",
   body: `<section class="page" aria-labelledby="contact-heading"><span class="eyebrow">Contact</span>
@@ -569,6 +589,163 @@ pages["contact"] = {
 <p><a class="btn" style="color:#fff" href="https://docs.google.com/forms/d/e/1FAIpQLSew5XXSKa6iRnOz9CNPbItINbSfRbctCEsksFqSD00xFDw91w/viewform">Open enquiry form</a></p>
 <p><a href="/privacy/">Privacy policy</a></p></section>`,
   jsonLd: [organizationLd, breadcrumbLd([["Home", "/"], ["Contact", "/contact/"]])],
+};
+
+// ---------- industry pages ----------
+const industryPage = (niche, path, body, ...extraLd) => ({ current: "automation", priority: "0.7", updated: updatedToday, body, jsonLd: [organizationLd, serviceLd(`Instagram automation for ${niche}`, `AutoGrow Media makes and posts 2 Instagram reels a day for ${niche}, up to 60 reels a month, made from the material you already have.`, path), ...extraLd] });
+
+pages["industries/coaching-institutes"] = {
+  title: "Instagram Automation for Coaching Institutes | AutoGrow",
+  description: "Two Instagram reels a day for your coaching institute, made and posted for you. Rs 2,999 a month, up to 60 reels, no shooting or editing from your side.",
+  ...industryPage("coaching institutes", "/industries/coaching-institutes/", `<span class="eyebrow">Coaching institutes</span>
+<h1>Instagram automation for coaching institutes</h1>
+<p class="lead">Two Instagram reels a day, made and posted for your institute. Rs 2,999 a month, up to 60 reels, no shooting or editing from your side.</p>
+<h2>What a coaching institute's page has to do</h2>
+<p>Parents and students look at the page before they call, and what they are checking is simple: is this institute active, who teaches here, and what does a batch actually look like. A page that goes quiet after admissions reads as a batch that did not fill, even when the teaching has not changed at all.</p>
+<h2>What we make for coaching institutes</h2>
+<ul>
+<li>Batch start dates, timings and the subjects covered</li>
+<li>Faculty introductions: who teaches what, and for how long</li>
+<li>Course structure, test series and how doubts are handled</li>
+<li>Admission steps: what a parent needs to bring and when</li>
+<li>The questions parents ask most, answered in 30 seconds</li>
+<li>Classroom, lab and library photos if you have them</li>
+<li>Results-day posts that name the exam and the batch, without promising outcomes</li>
+</ul>
+<h2>What we delivered for a coaching institute</h2>
+<p>A Pune institute teaching classes 5 to 12 across CBSE, State board, JEE, NEET and MHT-CET batches ran a full 60-reel cycle with us: 2 reels a day, posted at 12 PM and 7 PM from 27 November 2026. Their account had posters and photos but no reels, so the reels were built from their own posters, logo and staff photos. When they wanted the contact number on the end card changed, we changed it mid-cycle.</p>
+<p>That is what we can show: the delivery, the schedule and the material it was built from. We are not going to show it as proof of admissions, because we do not have their enquiry numbers and will not invent them.</p>
+<h2>How it runs</h2>
+<ol class="steps">
+<li>You pay for the month on the secure payment page.</li>
+<li>You fill one onboarding form: batches, faculty, subjects, area, language, and any photos or clips you have.</li>
+<li>We connect your Instagram through a secure step; you never share your password in chat.</li>
+<li>Reels go out at 12 PM and 7 PM, and you can ask for topic or style changes any time.</li>
+</ol>
+<h2>What it costs</h2>
+<p>Rs 2,999 per month for one business, up to 60 reels, posted at 12 PM and 7 PM. No joining fee, no contract, no auto-charge on a saved card. One plan covers one institute and one Instagram account.</p>
+<h2>What we do not do</h2>
+<ul>
+<li>We do not promise admissions, ranks or selections, and we do not write "100% result" claims.</li>
+<li>We do not reply to comments or DMs for you, and we do not run paid ads.</li>
+<li>We do not put up a topper's photo or a fee claim we cannot trace to something you gave us.</li>
+</ul>
+${ctaBlock("Start your institute's reels this week")}
+${faqHtml([
+  ["Can you post admission alerts on time?", "Yes. Tell us the dates when you onboard and the reels are scheduled around them. Short-notice changes are fine as long as they reach us before that day's posting."],
+  ["Do we need to shoot anything?", "No. Most institutes start from posters, logo, staff photos and a few classroom pictures. If you have clips from events or lectures, we will use those too."],
+  ["Can the reels be in Hindi?", "Yes. Hindi, English or a mix, whichever your students and parents actually speak. You choose during onboarding."],
+  ["We have two branches. Is that one plan?", "One plan covers one business and one Instagram account. A second branch with its own account is a separate arrangement, quoted separately."],
+])}`,
+    faqLd([
+      ["Can you post admission alerts on time?", "Yes. Tell us the dates when you onboard and the reels are scheduled around them. Short-notice changes are fine as long as they reach us before that day's posting."],
+      ["Do we need to shoot anything?", "No. Most institutes start from posters, logo, staff photos and a few classroom pictures. If you have clips from events or lectures, we will use those too."],
+      ["Can the reels be in Hindi?", "Yes. Hindi, English or a mix, whichever your students and parents actually speak. You choose during onboarding."],
+      ["We have two branches. Is that one plan?", "One plan covers one business and one Instagram account. A second branch with its own account is a separate arrangement, quoted separately."],
+    ]),
+    breadcrumbLd([["Home", "/"], ["Coaching institutes", "/industries/coaching-institutes/"]])),
+};
+
+pages["industries/preschools"] = {
+  title: "Instagram Automation for Preschools | AutoGrow Media",
+  description: "Two Instagram reels a day for your preschool, made and posted for you. Rs 2,999 a month, up to 60 reels, built from the photos and videos you already have.",
+  ...industryPage("preschools", "/industries/preschools/", `<span class="eyebrow">Preschools</span>
+<h1>Instagram automation for preschools</h1>
+<p class="lead">Two Instagram reels a day, made and posted for your preschool. Rs 2,999 a month, up to 60 reels, no shooting or editing from your side.</p>
+<h2>What a parent is looking for</h2>
+<p>A parent deciding on a preschool is not shopping for the cheapest fee. They are trying to picture their child's day: who will be with them, what the room looks like, what happens between drop-off and pickup, and whether the place feels calm. Instagram is usually where that picture gets formed, long before the first phone call.</p>
+<h2>What we make for preschools</h2>
+<ul>
+<li>Activity days, festivals and events, from your own footage</li>
+<li>Teachers and staff introductions, with their roles</li>
+<li>The daily routine: drop-off, snacks, nap, pickup</li>
+<li>Admission steps, documents and the age groups you take</li>
+<li>The questions parents ask most, answered in 30 seconds</li>
+<li>Classroom and play-area photos that show the space honestly</li>
+</ul>
+<h2>What we delivered for a preschool</h2>
+<p>A preschool in Haridwar, part of a national preschool chain, ran a 60-reel cycle with us: reels of 30 to 38 seconds, 40 in Hindi and 20 in English, posted at 12 PM and 7 PM from 1 December 2026. Everything was built from the school's own event and festival footage.</p>
+<p>We left out the school claims that could not be backed up, such as "best preschool in the city" and free-admission lines. A parent can tell the difference between a school that shows its day and one that repeats a slogan, and the second kind is what gets scrolled past.</p>
+<h2>How it runs</h2>
+<ol class="steps">
+<li>You pay for the month on the secure payment page.</li>
+<li>You fill one onboarding form: age groups, timings, staff, language, and the photos or clips you are happy to use.</li>
+<li>We connect your Instagram through a secure step; you never share your password in chat.</li>
+<li>Reels go out at 12 PM and 7 PM, and you can ask for topic or style changes any time.</li>
+</ol>
+<h2>What it costs</h2>
+<p>Rs 2,999 per month for one business, up to 60 reels, posted at 12 PM and 7 PM. No joining fee, no contract, no auto-charge on a saved card.</p>
+<h2>What we do not do</h2>
+<ul>
+<li>We do not publish footage of children unless the school has confirmed it may be used. The school sends what it is cleared to send.</li>
+<li>We do not write "best preschool" or free-admission claims, and we do not promise admissions.</li>
+<li>We do not reply to comments or DMs for you, and we do not run paid ads.</li>
+</ul>
+${ctaBlock("Start your preschool's reels this week")}
+${faqHtml([
+  ["Can we use photos of children?", "Only what your school has cleared for public use. You send the material and confirm it is allowed, and we build the reels from that. If you would rather not show faces at all, we can work with activities, classrooms and staff."],
+  ["The reels are 30 seconds. Is that enough?", "Yes. A reel that shows one thing clearly, a routine, a teacher, an activity, works better than a long video nobody finishes."],
+  ["Can we change the tone after the first few reels?", "Yes. Ask any time and we adjust topics and style for the rest of the cycle."],
+  ["Do you handle admissions enquiries?", "No. We make and post the reels. Enquiries that come in are yours to answer."],
+])}`,
+    faqLd([
+      ["Can we use photos of children?", "Only what your school has cleared for public use. You send the material and confirm it is allowed, and we build the reels from that."],
+      ["The reels are 30 seconds. Is that enough?", "Yes. A reel that shows one thing clearly, a routine, a teacher, an activity, works better than a long video nobody finishes."],
+      ["Can we change the tone after the first few reels?", "Yes. Ask any time and we adjust topics and style for the rest of the cycle."],
+      ["Do you handle admissions enquiries?", "No. We make and post the reels. Enquiries that come in are yours to answer."],
+    ]),
+    breadcrumbLd([["Home", "/"], ["Preschools", "/industries/preschools/"]])),
+};
+
+pages["industries/construction-and-interiors"] = {
+  title: "Instagram Automation for Construction & Interiors | AutoGrow",
+  description: "Two Instagram reels a day for your construction or interior business, made from your own site clips and photos. Rs 2,999 a month, up to 60 reels.",
+  ...industryPage("construction and interior businesses", "/industries/construction-and-interiors/", `<span class="eyebrow">Construction and interiors</span>
+<h1>Instagram automation for construction and interior businesses</h1>
+<p class="lead">Two Instagram reels a day, made and posted for your construction or interior business. Rs 2,999 a month, up to 60 reels, built from the clips and photos you already take on site.</p>
+<h2>The work is visible. The page is not.</h2>
+<p>Construction and interior work is the easiest thing in the world to show and the hardest to keep posting. Site photos pile up in a phone, the finished flat gets photographed for the client and never for the page, and the account ends up with one post from last Diwali. Meanwhile the customer comparing three contractors is looking at exactly that page.</p>
+<h2>What we make for construction and interior businesses</h2>
+<ul>
+<li>Finished work: rooms, kitchens, facades, shops, before and after</li>
+<li>Work in progress: site stages, materials, finishing details</li>
+<li>How you work: who runs the site, how a quote is prepared, what a timeline looks like</li>
+<li>Service area and the kind of projects you take</li>
+<li>The questions customers ask most, answered in 30 seconds</li>
+<li>Short walkthroughs cut from your own site clips</li>
+</ul>
+<h2>What we delivered for a construction and interior business</h2>
+<p>A Patna construction and interior business ran a 60-reel cycle with us: 35-second reels with voice-over in Hindi and Indian-accent English, 2 a day, posted at 12 PM and 7 PM from 28 November 2026. The reels were built entirely from the client's own project clips and site photos.</p>
+<p>We did not put project values or "cheapest in the city" claims on those reels, because neither can be checked. What the reels show is the work itself, which is what a customer is actually trying to judge.</p>
+<h2>How it runs</h2>
+<ol class="steps">
+<li>You pay for the month on the secure payment page.</li>
+<li>You fill one onboarding form and send site clips and photos, or give us access to a folder you already keep them in.</li>
+<li>We connect your Instagram through a secure step; you never share your password in chat.</li>
+<li>Reels go out at 12 PM and 7 PM, and you can ask for topic or style changes any time.</li>
+</ol>
+<h2>What it costs</h2>
+<p>Rs 2,999 per month for one business, up to 60 reels, posted at 12 PM and 7 PM. No joining fee, no contract, no auto-charge on a saved card. One plan covers one business and one Instagram account.</p>
+<h2>What we do not do</h2>
+<ul>
+<li>We do not invent project costs, completion times or client names.</li>
+<li>We do not use another company's site footage; everything comes from your own material.</li>
+<li>We do not reply to comments or DMs for you, and we do not run paid ads.</li>
+</ul>
+${ctaBlock("Start your site's reels this week")}
+${faqHtml([
+  ["We do not have good photos. Can we still start?", "Yes. Phone photos and short clips are enough, and most of our best reels come from ordinary site shots. If you have almost nothing, we can start with our own visuals in your colours while you collect a few clips."],
+  ["Can the voice-over be in Hindi?", "Yes. Hindi, English with an Indian accent, or a mix, whichever your customers speak. You choose during onboarding."],
+  ["How many clips do we need to send?", "Enough to cover the topics you want for the month. Most clients send a batch at the start and top it up when a project finishes."],
+  ["Can you show the same project more than once?", "Yes, in different ways: the finished room, a detail, the making of it. The same work can carry several reels without repeating itself."],
+])}`,
+    faqLd([
+      ["We do not have good photos. Can we still start?", "Yes. Phone photos and short clips are enough, and most of our best reels come from ordinary site shots."],
+      ["Can the voice-over be in Hindi?", "Yes. Hindi, English with an Indian accent, or a mix, whichever your customers speak. You choose during onboarding."],
+      ["How many clips do we need to send?", "Enough to cover the topics you want for the month. Most clients send a batch at the start and top it up when a project finishes."],
+      ["Can you show the same project more than once?", "Yes, in different ways: the finished room, a detail, the making of it."],
+    ]),
+    breadcrumbLd([["Home", "/"], ["Construction and interiors", "/industries/construction-and-interiors/"]])),
 };
 
 const legal = {
@@ -645,9 +822,9 @@ for (const [slug, page] of Object.entries(pages)) {
 }
 
 const sitemapUrls = [
-  { loc: "/", lastmod: today, priority: "1.0" },
-  ...Object.entries(pages).map(([slug, page]) => ({ loc: `/${slug}/`, lastmod: today, priority: page.priority || "0.5" })),
-  { loc: "/blog/", lastmod: today, priority: "0.8" },
+  { loc: "/", lastmod: updatedToday, priority: "1.0" },
+  ...Object.entries(pages).map(([slug, page]) => ({ loc: `/${slug}/`, lastmod: page.updated || today, priority: page.priority || "0.5" })),
+  { loc: "/blog/", lastmod: updatedToday, priority: "0.8" },
   ...posts.map((post) => ({ loc: `/blog/${post.slug}/`, lastmod: post.dateModified, priority: "0.8" })),
 ];
 write(path.join(root, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map((u) => `  <url>\n    <loc>${absolute(u.loc)}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n    <priority>${u.priority}</priority>\n  </url>`).join("\n")}\n</urlset>\n`);
