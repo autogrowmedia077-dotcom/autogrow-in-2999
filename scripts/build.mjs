@@ -390,42 +390,57 @@ ${faqHtml([
 pages["case-studies"] = {
   title: "Case Studies: Instagram Reels We Delivered | AutoGrow Media",
   updated: updatedToday,
-  description: "Real AutoGrow Media customer cycles: business type, city, how many reels were made and posted, and the posting schedule. Delivery facts only, no invented numbers.",
+  description: "The businesses that run on the AutoGrow Instagram Autopilot plan, named, with the month each started, and the delivery facts from their reel cycles.",
   current: "cases",
   priority: "0.7",
   body: `<span class="eyebrow">Case studies</span>
 <h1>What we actually delivered</h1>
 <p class="lead">Every entry below is a real customer cycle: a business that paid, connected their account, and had reels made and posted on a schedule. We list what we delivered, not what we wish had happened.</p>
-<div class="note-box"><p><strong>Two things we deliberately do not do here.</strong> First, we do not print views, follower counts or "reach" figures, because we do not have reliable access to every client's Instagram analytics and we will not put numbers on this page that we cannot check. Second, we do not name clients until they say we can. If you want to see a live profile we run, ask us and we will request that client's permission for you.</p></div>
+<div class="note-box"><p><strong>Two things we deliberately do not do here.</strong> First, we do not print views, follower counts, income or "reach" figures, because we do not have reliable access to every client's Instagram analytics and we will not put numbers on this page that we cannot check. Second, we name the businesses we work with and nothing more about them. If you are a customer and you want your business removed from this page, tell us and it comes off the same day.</p></div>
+<h2>Customers on the plan</h2>
+<p>These are the businesses that have paid for the Instagram Autopilot plan, with the month each one started. We list what the business does and when it began. We do not publish their numbers, their income, or anything they have not put on their own public page.</p>
+<ul class="customer-list">
+<li><strong><a href="https://aditiinstitute.in/" target="_blank" rel="noopener">Aditi Institute of Housing Society Management</a></strong>, Mumbai. Courses in housing-society management, society accounting and facility management for homemakers, retirees and freshers. Started November 2026. <a href="https://www.instagram.com/aditiinstitute/" target="_blank" rel="noopener">Instagram</a></li>
+<li><strong>Patil Ujjwal Coaching Classes</strong>, Pune. Classes 5 to 12, CBSE and State board, with JEE, NEET and MHT-CET batches. Started November 2026. <a href="https://www.instagram.com/pucc_28/" target="_blank" rel="noopener">Instagram</a></li>
+<li><strong><a href="https://shemrockriverdale.com/" target="_blank" rel="noopener">Shemrock Riverdale School</a></strong>, Haridwar. Preschool and primary school, part of the Shemrock chain. Started November 2026. <a href="https://www.instagram.com/shemrockschoolharidwar/" target="_blank" rel="noopener">Instagram</a></li>
+<li><strong>G-Champ Abacus</strong>. Abacus and mental-maths classes, sold to parents and as a franchise. Started November 2026. <a href="https://www.instagram.com/g.champ.abacus/" target="_blank" rel="noopener">Instagram</a></li>
+<li><strong>Pyropeel Skin Academy</strong>. Skin-treatment and salon training courses. Started November 2026. <a href="https://www.instagram.com/pyropeel_skin_academy/" target="_blank" rel="noopener">Instagram</a></li>
+<li><strong>Brothers Construction &amp; Interior</strong>, Patna. Construction and interior work for homes and shops. Started November 2026. <a href="https://www.instagram.com/brothersconstruction.interior/" target="_blank" rel="noopener">Instagram</a></li>
+<li><strong>F&amp;S Real Estate</strong>. A real estate business. Started November 2026.</li>
+<li><strong>Sanskriti Science Tutorials</strong>, Mumbai. Science coaching for classes 8 to 12, JEE, NEET and MHT-CET. Started December 2026. <a href="https://www.instagram.com/sanskritiscience/" target="_blank" rel="noopener">Instagram</a></li>
+<li><strong>INSPECT Educare (Thrive in Careers)</strong>, Bengaluru. Leadership and career training programmes. Started December 2026.</li>
+<li><strong>Abir Kumar Chandra</strong>, an AI and technology explainer page on Instagram. Started December 2026. <a href="https://www.instagram.com/abir.chandra10/" target="_blank" rel="noopener">Instagram</a></li>
+</ul>
+<p>That list is not everyone who has paid. It is everyone whose payment and start month we can confirm from our own records, and whose business we can describe without guessing. Where we could not confirm either, the business is not listed.</p>
 <h2>The cycles</h2>
 <div class="case-grid">
 <article class="case">
 <span class="badge">Education · Mumbai</span>
-<h3>Housing-society management institute</h3>
+<h3>Aditi Institute of Housing Society Management</h3>
 <p>A Mumbai institute that teaches housing-society management, society accounting and facility management to homemakers, retirees and freshers.</p>
 <ul><li>60-reel cycle, 2 reels a day</li><li>Posted at 12 PM and 7 PM from 19 November 2026</li><li>Built from the institute's own classroom photos and course topics</li><li>Topics kept to what the course covers; no placement or income claims</li></ul>
 </article>
 <article class="case">
 <span class="badge">Education franchise</span>
-<h3>Abacus and mental-maths franchise</h3>
+<h3>G-Champ Abacus</h3>
 <p>A franchise brand selling abacus classes to parents and franchise opportunities to partners.</p>
 <ul><li>60 reels made in one batch, 2 posted a day</li><li>Hindi, Marathi and English versions</li><li>Posted at 12 PM and 7 PM from 27 November 2026</li><li>Two reel types: parent-facing admission reels and partner-facing franchise reels</li></ul>
 </article>
 <article class="case">
 <span class="badge">Coaching · Pune</span>
-<h3>Coaching classes for classes 5 to 12</h3>
+<h3>Patil Ujjwal Coaching Classes</h3>
 <p>A Pune coaching institute teaching CBSE, State board, JEE, NEET and MHT-CET batches.</p>
 <ul><li>60-reel cycle, 2 reels a day</li><li>Posted at 12 PM and 7 PM from 27 November 2026</li><li>Their account had posters and photos but no reels, so reels were built from their own posters, logo and staff photos</li><li>Contact number on the end card changed mid-cycle at the client's request</li></ul>
 </article>
 <article class="case">
 <span class="badge">Preschool · Haridwar</span>
-<h3>Preschool and primary school</h3>
+<h3>Shemrock Riverdale School</h3>
 <p>A preschool in Haridwar, part of a national preschool chain.</p>
 <ul><li>60 reels, 30 to 38 seconds each</li><li>40 in Hindi, 20 in English</li><li>Posted at 12 PM and 7 PM from 1 December 2026</li><li>Built from the school's own event and festival footage and videos</li><li>School claims like "best preschool" and free-admission lines were left out of the reels</li></ul>
 </article>
 <article class="case">
 <span class="badge">Construction · Patna</span>
-<h3>Construction and interior business</h3>
+<h3>Brothers Construction &amp; Interior</h3>
 <p>A Patna business doing construction and interior work for homes and shops.</p>
 <ul><li>60-reel cycle, 2 reels a day</li><li>35-second reels with voice-over, Hindi and Indian-accent English</li><li>Posted at 12 PM and 7 PM from 28 November 2026</li><li>Built from the client's own project clips and site photos</li></ul>
 </article>
