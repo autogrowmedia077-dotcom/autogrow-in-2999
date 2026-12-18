@@ -37,7 +37,7 @@ Modern AI-assisted content engines now handle ideas, scripts, branded video gene
 - **Output:** 60 branded Reels a month (2 Reels every day), without shooting or editing daily.
 - **Best use case:** When your goal is to make sure your Instagram page never looks inactive and keeps appearing in your local audience's feed every day.
 
-> **Put your Instagram on autopilot with AutoGrow Media:** No shooting, no editing — 2 branded Reels every day (60/month), made around your business name and city. [See plans and the live demo →](https://autogrowmedia.store/)
+> **Put your Instagram on autopilot with AutoGrow Media:** No shooting, no editing — 2 branded Reels every day (60/month), made around your business name and city. [See plans and the live demo →](https://autogrowmedia.in/)
 
 ## Which Option Is Right for You?
 
@@ -49,4 +49,4 @@ Modern AI-assisted content engines now handle ideas, scripts, branded video gene
 
 ---
 
-**Want to keep your business Instagram page active every day?** [See setup details on AutoGrow Media →](https://autogrowmedia.store/)
+**Want to keep your business Instagram page active every day?** [See setup details on AutoGrow Media →](https://autogrowmedia.in/)

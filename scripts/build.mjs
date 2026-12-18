@@ -145,12 +145,14 @@ const ctaBlock = (heading, secondary = ["See what is included", "/pricing/"]) =>
 
 // ---------- blog ----------
 function inlineMarkdown(text) {
-  return esc(text).replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*]+)\*/g, "$1<em>$2</em>").replace(/\[(.+?)\]\((https?:\/\/[^)]+|\/[^)]*)\)/g, '<a href="$2">$1</a>');
+  return esc(text).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*]+)\*/g, "$1<em>$2</em>").replace(/\[(.+?)\]\((https?:\/\/[^)]+|\/[^)]*)\)/g, '<a href="$2">$1</a>');
 }
 function markdownBlocks(markdown) {
-  const lines = markdown.trim().split(/\r?\n/); const blocks = []; let paragraph = []; let list = [];
+  const lines = markdown.trim().split(/\r?\n/); const blocks = []; let paragraph = []; let list = []; let olist = [];
   const fp = () => { if (paragraph.length) blocks.push(`<p>${inlineMarkdown(paragraph.join(" "))}</p>`); paragraph = []; };
-  const fl = () => { if (list.length) blocks.push(`<ul>${list.map((i) => `<li>${inlineMarkdown(i)}</li>`).join("")}</ul>`); list = []; };
+  const ful = () => { if (list.length) blocks.push(`<ul>${list.map((i) => `<li>${inlineMarkdown(i)}</li>`).join("")}</ul>`); list = []; };
+  const fol = () => { if (olist.length) blocks.push(`<ol>${olist.map((i) => `<li>${inlineMarkdown(i)}</li>`).join("")}</ol>`); olist = []; };
+  const fl = () => { ful(); fol(); };
   for (const rawLine of lines) {
     const line = rawLine.trim();
     if (!line) { fp(); fl(); continue; }
@@ -158,7 +160,8 @@ function markdownBlocks(markdown) {
     if (line.startsWith("### ")) { fp(); fl(); blocks.push(`<h3>${inlineMarkdown(line.slice(4))}</h3>`); continue; }
     if (line === "---") { fp(); fl(); blocks.push("<hr>"); continue; }
     if (line.startsWith("> ")) { fp(); fl(); blocks.push(`<blockquote><p>${inlineMarkdown(line.slice(2))}</p></blockquote>`); continue; }
-    if (line.startsWith("- ")) { fp(); list.push(line.slice(2)); continue; }
+    if (/^\d+\.\s/.test(line)) { fp(); ful(); olist.push(line.replace(/^\d+\.\s+/, "")); continue; }
+    if (line.startsWith("- ")) { fp(); fol(); list.push(line.slice(2)); continue; }
     fl(); paragraph.push(line);
   }
   fp(); fl(); return blocks;
@@ -838,7 +841,7 @@ for (const [slug, page] of Object.entries(pages)) {
 const sitemapUrls = [
   { loc: "/", lastmod: updatedToday, priority: "1.0" },
   ...Object.entries(pages).map(([slug, page]) => ({ loc: `/${slug}/`, lastmod: page.updated || today, priority: page.priority || "0.5" })),
-  { loc: "/blog/", lastmod: updatedToday, priority: "0.8" },
+  { loc: "/blog/", lastmod: posts[0]?.dateModified || updatedToday, priority: "0.8" },
   ...posts.map((post) => ({ loc: `/blog/${post.slug}/`, lastmod: post.dateModified, priority: "0.8" })),
 ];
 write(path.join(root, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${sitemapUrls.map((u) => `  <url>\n    <loc>${absolute(u.loc)}</loc>\n    <lastmod>${u.lastmod}</lastmod>\n    <priority>${u.priority}</priority>\n  </url>`).join("\n")}\n</urlset>\n`);

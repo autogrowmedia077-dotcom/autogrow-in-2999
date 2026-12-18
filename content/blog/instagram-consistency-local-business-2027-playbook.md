@@ -31,7 +31,7 @@ The biggest advantage of Instagram Reels is that they are also shown to **non-fo
 - Put the customer's problem or a local hook directly in the first 3 seconds.
 - Use simple English that people in your city understand easily.
 
-> **Does posting stop because you do not have time?** AutoGrow Media sets up your complete content engine in 24–48 hours and automatically posts 2 branded Reels every day. [Start now →](https://autogrowmedia.store/)
+> **Does posting stop because you do not have time?** AutoGrow Media sets up your complete content engine in 24–48 hours and automatically posts 2 branded Reels every day. [Start now →](https://autogrowmedia.in/)
 
 ### Week 3: Increase Question and Trust Content
 - Make short FAQ Reels around the questions customers ask when they visit your shop.
@@ -46,4 +46,4 @@ In local business marketing, **the consistency of showing up every day** is wort
 
 ---
 
-**Start 2027 with an active, consistent Instagram page.** [See your plan on AutoGrow Media →](https://autogrowmedia.store/)
+**Start 2027 with an active, consistent Instagram page.** [See your plan on AutoGrow Media →](https://autogrowmedia.in/)
