@@ -22,7 +22,7 @@ Your existing followers can still see those posts, which hides the problem at fi
 
 ## 2. Sends per Reach and Watch Time Beat Follower Count
 
-Instagram head Adam Mosseri has repeatedly pointed to three core ranking signals: **average watch time**, **likes per reach**, and **sends per reach** (how often viewers share a Reel via DM).
+Instagram head Adam Mosseri has said the number of **sends per reach** (how often viewers share a Reel in a DM) correlates more with overall reach than anything else he looks at, and has pointed to likes per reach, comments per reach and sends per reach as the rates that matter, rather than raw counts or watch time alone.
 
 For reaching *new* local customers, DM shares carry outsized weight. A boutique in Indore or a cafe in Jabalpur with 500 followers can still reach thousands of nearby viewers if a 20-second Reel makes someone tap share and message a friend, *"Let's check this place out this weekend."*
 
@@ -35,7 +35,7 @@ To earn that watch time and share:
 
 ## 3. "Your Algorithm" Rewards Clear Niche Focus
 
-With Instagram's **Your Algorithm** feature rolling out globally in English in mid-2026, users can now see the exact topics Instagram associates with their feed and tell the app what they want more or less of.
+With Instagram's **Your Algorithm** feature, which has been rolling out to more users through 2025 and 2026, people can see the topics Instagram associates with their feed and tell the app what they want more or less of.
 
 For local business accounts, chasing unrelated viral trends backfires. If a dental clinic posts random cricket memes one day and a teeth-whitening FAQ the next, Instagram has a harder time matching the account to local users actively interested in dental care.
 
@@ -43,7 +43,7 @@ Stick to 3 to 5 core topics your buyers actually care about—such as service ex
 
 ## 4. Keep Hashtags Focused (Up to 5) and Write Searchable Captions
 
-Stuffing 25 generic hashtags into captions is outdated—Instagram itself now emphasizes keeping hashtags concise (up to 5 relevant tags) while relying heavily on the actual words in your bio, captions, and on-screen text for Instagram Search.
+Stuffing 25 generic hashtags into captions is not just outdated: Instagram now caps a post at five hashtags, and leans heavily on the actual words in your bio, captions and on-screen text for Instagram Search.
 
 Instead of vague captions like *"New collection out now 🔥"*, write clear, natural lines that include what you offer and where you are located, such as *"Handloom festive kurtis now in stock at our Civil Lines boutique—message us for sizes and store timings."*
 
@@ -61,3 +61,10 @@ No strategy or tool can honestly guarantee viral views, follower counts, or sale
 ---
 
 **Ready to keep your business Instagram active every single day without shooting or editing?** [Explore AutoGrow Media's daily 2-Reel autopilot plan →](https://autogrowmedia.in/)
+
+## Sources
+
+- [TechCrunch: Instagram restricts the reach of content aggregators, April 2026](https://techcrunch.com/2026/04/30/instagram-restricts-reach-of-content-aggregators-in-new-crackdown/)
+- [Social Media Today: Instagram chief says post share rates are a key driver of reach](https://www.socialmediatoday.com/news/instagram-chief-post-share-rates-key-driver-reach/716540/)
+- [Digital Trends: Instagram now limits you to five hashtags per post](https://www.digitaltrends.com/social-media/instagram-now-limits-you-to-five-hashtags-per-post/)
+- [The Verge: Instagram's Your Algorithm lets users tell the app what they want](https://www.theverge.com/tech/947898/meta-instagram-your-algorithm-main-feed-tell)

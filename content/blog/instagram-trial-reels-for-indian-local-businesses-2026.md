@@ -16,9 +16,7 @@ A boutique gym in Pune, a dental clinic in Jaipur, or a salon in Bhopal often wa
 
 When you toggle **Trial** on before publishing a Reel, Instagram shows that video first **only to people who do not follow you**. It does not appear on your main profile grid or your Reels tab unless you choose to share it later.
 
-As of late 2026, two practical updates make Trial Reels much easier for small local businesses to use:
-- **Lower follower threshold:** Public **Business and Creator** accounts only need **200 followers** (personal accounts still need 1,000+), provided the account is eligible for recommendations under **Settings → Account Status**.
-- **Native scheduling:** Since April 2026, you can schedule Trial Reels directly inside the Instagram app instead of publishing them manually.
+The follower threshold is where most small businesses get stopped: public **Business and Creator** accounts need **200 followers**, while personal accounts still need 1,000 or more. The account also has to be eligible to appear in recommendations, and Instagram notes that a public account which loses that eligibility loses access to Trial Reels as well.
 
 Instagram also evaluates Trial Reels independently, meaning a test that underperforms will not drag down the ranking of your regular Reels.
 
@@ -51,3 +49,7 @@ No feature can honestly guarantee viral views, follower spikes, or walk-in sales
 ---
 
 **Ready to publish 60 niche-specific, locally tailored Reels to your Instagram every month without shooting or editing?** [Explore AutoGrow Media's daily Reels autopilot plan →](https://autogrowmedia.in/)
+
+## Sources
+
+- [Instagram Help Center: About trial reels on Instagram](https://help.instagram.com/1013292530224018)

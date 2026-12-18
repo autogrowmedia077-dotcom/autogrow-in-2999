@@ -14,7 +14,7 @@ In 2026, Instagram Insights gives you far clearer clues than raw view counts. Tw
 
 ## Why Reels Still Matter Most for Small Local Accounts
 
-According to a December 2026 Socialinsider study analyzing millions of Instagram posts, Reels still deliver the highest reach rate specifically for accounts **under 50,000 followers**—with smaller accounts seeing nearly double the reach rate of large brands.
+Socialinsider's Instagram Reels statistics report (first published June 2026, last updated 3 December 2026, built on roughly 974,000 posts from brands with 1,000 to 1 million followers) found that Reels are the top-performing format for reach only up to **50,000 followers**, and that carousels take the lead above that size.
 
 For an Indian dental clinic, coaching institute, salon, gym, or electronics store with a few hundred or a few thousand followers, Reels remain the most reliable way to appear in front of nearby non-followers. The catch is simple: cold viewers decide in under three seconds whether to stay or swipe.
 
@@ -39,7 +39,7 @@ If your Retention Chart drops like a cliff in the first three seconds, one of th
 
 1. **Cut logo intros and slow greetings:** Starting with a 3-second spinning logo or *"Hello friends, welcome back to our page"* is the fastest way to trigger a swipe. Put your brand name subtly in the corner or at the end instead.
 2. **State the local problem in Frame 1:** Open immediately with a crisp visual and readable on-screen line your buyer cares about—for example, *"3 things to check before buying a fast charger"* (mobile shop) or *"Does teeth scaling weaken enamel?"* (dental clinic).
-3. **Keep pacing tight (typically 20–60 seconds):** Socialinsider's 2026 data found **30–60 second Reels** led overall reach rates, while videos stretching past two minutes dropped sharply. Cut pauses and get straight to the takeaway.
+3. **Keep pacing tight (typically 30–60 seconds):** Socialinsider's 2026 data found **30–60 second Reels** led overall reach rates, while videos stretching past two minutes dropped sharply. Cut pauses and get straight to the takeaway.
 4. **Watch where the line flattens:** On your Retention Chart, find the Reels where the curve stays flatter past the 5-second mark. Those topics—usually quick FAQs, myth-busters, before-and-after reveals, or local buyer tips—are the formats worth repeating every week.
 
 ## Track Enquiries, Not Just Views
@@ -51,3 +51,7 @@ No metric tweak or posting schedule can honestly guarantee viral views, follower
 ---
 
 **Want 60 hook-driven, branded Reels going live on your Instagram every month without shooting or editing?** [Explore AutoGrow Media's daily Reels autopilot plan →](https://autogrowmedia.in/)
+
+## Sources
+
+- [Socialinsider: Instagram Reels performance statistics for 2026, updated 3 December 2026](https://www.socialinsider.io/blog/instagram-reels-statistics/)

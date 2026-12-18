@@ -145,7 +145,7 @@ const ctaBlock = (heading, secondary = ["See what is included", "/pricing/"]) =>
 
 // ---------- blog ----------
 function inlineMarkdown(text) {
-  return esc(text).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*]+)\*/g, "$1<em>$2</em>").replace(/\[(.+?)\]\((https?:\/\/[^)]+|\/[^)]*)\)/g, '<a href="$2">$1</a>');
+  return esc(text).replace(/`([^`]+)`/g, "<code>$1</code>").replace(/\*\*(.+?)\*\*/g, "<strong>$1</strong>").replace(/(^|[^*])\*([^*]+)\*/g, "$1<em>$2</em>").replace(/\[(.+?)\]\((https?:\/\/[^)]+|\/[^)]*)\)/g, (m, label, href) => href.startsWith("http") && !href.includes("autogrowmedia.in") ? `<a href="${href}" target="_blank" rel="noopener">${label}</a>` : `<a href="${href}">${label}</a>`);
 }
 function markdownBlocks(markdown) {
   const lines = markdown.trim().split(/\r?\n/); const blocks = []; let paragraph = []; let list = []; let olist = [];

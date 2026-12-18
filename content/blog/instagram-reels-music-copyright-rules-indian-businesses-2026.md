@@ -47,3 +47,8 @@ No audio track or posting schedule can honestly guarantee viral views, follower 
 ---
 
 **Ready to publish 60 original, commercial-safe Reels to your business Instagram every month on autopilot?** [Explore AutoGrow Media's daily Reels plan →](https://autogrowmedia.in/)
+
+## Sources
+
+- [Bar and Bench: businesses cannot use songs from social media audio libraries for promotion without a licence, Bombay High Court](https://www.barandbench.com/news/litigation/businesses-cant-use-songs-from-social-media-audio-libraries-for-promotion-without-licence-bombay-high-court)
+- [The Indian Express: businesses cannot use songs from social media libraries without a licence, Bombay High Court](https://indianexpress.com/article/legal-news/businesses-songs-social-media-libraries-licence-bombay-high-court-11004879/)

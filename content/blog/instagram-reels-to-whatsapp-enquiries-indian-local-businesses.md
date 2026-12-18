@@ -52,3 +52,8 @@ No profile button or posting tool can honestly guarantee viral views, enquiry vo
 ---
 
 **Want 60 locally tailored, branded Reels published to your Instagram every month without shooting or editing?** [Explore AutoGrow Media's daily Reels autopilot plan →](https://autogrowmedia.in/)
+
+## Sources
+
+- [WhatsApp Help Center: how to add a WhatsApp Business account to an Instagram profile](https://faq.whatsapp.com/647574060315065)
+- [WhatsApp Help Center: how to use click to chat (wa.me links)](https://faq.whatsapp.com/5913398998672934)

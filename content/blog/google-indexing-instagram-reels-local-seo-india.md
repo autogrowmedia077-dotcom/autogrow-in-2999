@@ -10,7 +10,7 @@ imageAlt: "Young Indian cafe owner checking his smartphone at a sunlit coffee sh
 
 For years, Instagram content lived inside a walled garden. A cafe, clinic, or salon could publish a helpful Reel, get a burst of views for 48 hours, and then watch it disappear into the profile grid where Google Search users would never see it.
 
-That wall is no longer there. Google now indexes public posts and Reels from eligible professional Instagram accounts (Business and Creator profiles set to public, 18+, covering content published from January 2020 onward). For Indian local businesses, this changes how everyday Instagram posting supports long-term local visibility.
+That wall has been coming down for a few years. Instagram's own help documentation, as reported by Social Media Today, says search engines are allowed to index photos and videos from public reels and posts published from 1 January 2020 onwards, from accounts that meet its criteria, including the account holder being over 18. Instagram has been extending this to more regions since 2025, so whether your public posts already show up in Google depends on where your audience is. For Indian local businesses, it changes how everyday Instagram posting supports long-term local visibility.
 
 ## Why This Matters for Local Shops, Clinics, and Cafes
 
@@ -62,3 +62,7 @@ Having Google index Instagram does not guarantee first-page rankings, viral view
 ---
 
 **Want 60 niche-specific, locally optimized Reels published to your Instagram every month without shooting or editing?** [Explore AutoGrow Media's daily autopilot plan →](https://autogrowmedia.in/)
+
+## Sources
+
+- [Social Media Today: Instagram expands Google access to public posts to more regions](https://www.socialmediatoday.com/news/instagram-expanding-google-search-indexing-public-posts-more-regions/752891/)

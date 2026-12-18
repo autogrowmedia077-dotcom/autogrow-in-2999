@@ -49,3 +49,8 @@ No tool or policy checklist can guarantee viral reach, follower counts, or sales
 ---
 
 **Ready to keep your local business Instagram active with 60 branded Reels every month on autopilot?** [Explore AutoGrow Media's daily Reels plan →](https://autogrowmedia.in/)
+
+## Sources
+
+- [Meta Transparency Center: transparency for AI-generated media, updated 2 December 2026](https://transparency.meta.com/enforcement/taking-action/transparency-for-ai-generated-media/)
+- [TechCrunch: Instagram cracks down on undisclosed realistic AI-generated content, 2 December 2026](https://techcrunch.com/2026/12/02/instagram-cracks-down-on-undisclosed-realistic-ai-generated-content/)
