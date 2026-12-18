@@ -193,14 +193,16 @@ for (const post of posts) {
     { "@context": "https://schema.org", "@type": "BlogPosting", headline: post.title, description: post.description, image: [absolute(post.image)], datePublished: `${post.datePublished}T00:00:00+05:30`, dateModified: `${post.dateModified}T00:00:00+05:30`, author: { "@type": "Organization", name: "AutoGrow Media Team", url: `${siteUrl}/about/` }, publisher: { "@id": `${siteUrl}/#organization` }, mainEntityOfPage: { "@type": "WebPage", "@id": absolute(canonicalPath) } },
     { "@context": "https://schema.org", "@type": "BreadcrumbList", itemListElement: [{ "@type": "ListItem", position: 1, name: "Home", item: `${siteUrl}/` }, { "@type": "ListItem", position: 2, name: "Blog", item: `${siteUrl}/blog/` }, { "@type": "ListItem", position: 3, name: post.title, item: absolute(canonicalPath) }] },
   ];
+  const ctaAside = post.cta === "false" ? "" : ctaBlock("Keep your Instagram active every day");
+  const sourcesAt = blocks.indexOf("<h2>Sources</h2>");
+  const bodyBlocks = sourcesAt > -1 ? [...blocks.slice(0, sourcesAt), ctaAside, ...blocks.slice(sourcesAt)] : [...blocks, ctaAside];
   const body = `<article class="article">
 <span class="badge">${esc(post.category)}</span>
 <h1>${esc(post.title)}</h1>
 <p class="lead">${esc(post.description)}</p>
 <div class="meta"><span>By AutoGrow Media Team</span><span>Published ${formatDate(post.datePublished)}</span><span>Updated ${formatDate(post.dateModified)}</span><span>${post.readingTime} min read</span></div>
 <img class="hero-img" src="${post.image}" alt="${esc(post.imageAlt)}" width="1280" height="720" fetchpriority="high" decoding="async">
-${blocks.join("\n")}
-${post.cta === "false" ? "" : ctaBlock("Keep your Instagram active every day")}
+${bodyBlocks.filter(Boolean).join("\n")}${post.cta === "false" ? "\n" : ""}
 </article>`;
   write(path.join(root, "blog", post.slug, "index.html"), layout({ title: `${post.seoTitle || post.title} | AutoGrow Media`, description: post.description, canonicalPath, image: post.image, type: "article", article: post, jsonLd, current: "blog", body }));
 }

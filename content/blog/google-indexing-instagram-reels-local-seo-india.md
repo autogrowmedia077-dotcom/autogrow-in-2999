@@ -1,5 +1,5 @@
 ---
-title: "Google Now Shows Public Instagram Reels in Search Results: How Indian Local Businesses Can Benefit"
+title: "Google Shows Public Instagram Reels in Search Results: How Indian Local Businesses Can Benefit"
 description: "Public posts and Reels from professional Instagram accounts can now appear directly in Google Search. Here is how Indian shops, salons, cafes, and clinics can optimize captions and bios for local discovery."
 datePublished: "2026-12-09"
 dateModified: "2026-12-09"
